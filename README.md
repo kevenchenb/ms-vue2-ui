@@ -1,4 +1,4 @@
-```html:techepub.html
+```javascr
 模块一：PBR 材质深度调优( 核心中的核心 )
 // ------- 清澈玻璃
 new THREE.MeshPhysicalMaterial({
